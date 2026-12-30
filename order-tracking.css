@@ -1,0 +1,1 @@
+@import url('./style.css');.tracking-layout{display:grid;grid-template-columns:1fr 340px;gap:24px}.tracking-card,.details-card{padding:20px}.tracking-card h2{margin-bottom:26px}@media(max-width:768px){.tracking-layout{grid-template-columns:1fr}}
